@@ -1,0 +1,8 @@
+streamlit
+opencv-python-headless
+pyyaml==5.1
+torch
+torchvision
+numpy
+typing-extensions 
+pandas
